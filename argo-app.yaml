@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repURL:
-    targetRevision:
-    path:
+    repURL: https://github.com/nabiulla14/argo-lab.git
+    targetRevision: main
+    path: .
   destination:
     server: https://172.18.0.3:6443
     namespace: default
