@@ -10,7 +10,7 @@ spec:
     targetRevision: main
     path: .
   destination:
-    server: https://172.18.0.3:6443
+    server: https://kubernetes.default.svc 
     namespace: default
   syncPolicy:
     automated:
