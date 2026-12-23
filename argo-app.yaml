@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repURL: https://github.com/nabiulla14/argo-lab.git
+    repoURL: https://github.com/nabiulla14/argo-lab.git
     targetRevision: main
     path: .
   destination:
